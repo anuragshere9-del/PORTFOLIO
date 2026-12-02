@@ -1,0 +1,6 @@
+# Static site: the whole portfolio is one self-contained HTML file.
+# There is no framework or package manager; the build just publishes that
+# file as dist/index.html so it is served at the site root.
+[build]
+  command = 'mkdir -p dist && cp "Anurag — Web designer for small businesses.html" dist/index.html'
+  publish = "dist"
